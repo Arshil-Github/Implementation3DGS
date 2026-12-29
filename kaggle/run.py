@@ -1,6 +1,6 @@
 import importlib, os, pathlib, subprocess, sys
 
-REPO = "https://github.com/Arshil-Github/YOUR_REPO.git"
+REPO = "https://github.com/Arshil-Github/Implementation3DGS.git"
 SCRIPT = "smoke.py"
 
 def sh(*cmd, **kw):
